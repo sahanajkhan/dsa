@@ -5,7 +5,7 @@ using namespace std;
 
 void bfs(int start , vector<int> adj[] ,int n){
 
-    vector<bool> vis(n , false);
+    vector<bool> vis(n , false); // koi bhi node repeat na ho
 
     queue<int>q;
 
@@ -34,14 +34,15 @@ void bfs(int start , vector<int> adj[] ,int n){
 
 
 int main(){
-    int n = 4;
+    int n = 5;
 
     vector<int> adj[n];
 
     adj[0].push_back(1);
     adj[1].push_back(2);
     adj[2].push_back(4);
-    adj[3].push_back(5);
+    adj[0].push_back(3);
+    
 
     cout<< "bfs traversal : ";
 
